@@ -1,0 +1,12 @@
+# build output
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+*.user
+
+# what the broker produces while it runs
+data/
+*.log
